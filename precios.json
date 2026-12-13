@@ -1,0 +1,265 @@
+{
+  "actualizado": "2026-12-13T05:45:00-06:00",
+  "tipoCambio": 446,
+  "combustible": {
+    "regular": 704,
+    "super": 777,
+    "diesel": 798,
+    "nota": "Precios por litro aprobados por ARESEP para diciembre 2026"
+  },
+  "buses": {
+    "fortuna": 4320,
+    "samara": 4470,
+    "irazu": 3000,
+    "urbano": 500
+  },
+  "entradas": {
+    "catarataUSD": 10,
+    "arenal": 1000,
+    "irazu": 1000,
+    "irazuParqueo": 2000,
+    "kalambu": 6000,
+    "zapoteJuego": 2000
+  },
+  "peajes": {
+    "ruta27": 2510
+  },
+  "picks": {
+    "carro": {
+      "fortuna": "20213138",
+      "samara": "44646379"
+    },
+    "sin": {
+      "fortuna": "20213138",
+      "samara": "1632917534938563955"
+    }
+  },
+  "airbnb": [
+    {
+      "id": "1314792922308779271",
+      "zona": "fortuna",
+      "nombre": "Vista hermosa",
+      "tipo": "Casa entera · 1 cama",
+      "rating": 4.95,
+      "resenas": 127,
+      "total": 60000,
+      "cancelGratis": true,
+      "carro": false,
+      "disponible": true,
+      "nota": "En lo alto con vista, a 10 min del centro y de la catarata; súper cerca.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 60000
+        }
+      ]
+    },
+    {
+      "id": "20213138",
+      "zona": "fortuna",
+      "nombre": "Apartamento Colibrí con aire acondicionado",
+      "tipo": "Apartamento · 1 cama",
+      "rating": 4.81,
+      "resenas": 497,
+      "total": 45454,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "La más barata; superanfitrión, con A/C.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 45454
+        }
+      ]
+    },
+    {
+      "id": "1546402040787053105",
+      "zona": "fortuna",
+      "nombre": "Tiny Arenal Studio #2",
+      "tipo": "Minicasa · 1 cama",
+      "rating": 4.96,
+      "resenas": 55,
+      "total": 62500,
+      "cancelGratis": true,
+      "carro": false,
+      "disponible": true,
+      "nota": "Minicasa muy bien calificada.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 62500
+        }
+      ]
+    },
+    {
+      "id": "1379752676351048625",
+      "zona": "fortuna",
+      "nombre": "Refugio romántico con jacuzzi y vista al Arenal",
+      "tipo": "Casa entera · cama king",
+      "rating": 5.0,
+      "resenas": 32,
+      "total": 64326,
+      "cancelGratis": false,
+      "carro": true,
+      "disponible": true,
+      "nota": "Jacuzzi y vista al volcán; queda en Monterrey, mejor con carro.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 64326
+        }
+      ]
+    },
+    {
+      "id": "687818979055220626",
+      "zona": "fortuna",
+      "nombre": "Casita Tutú #2",
+      "tipo": "Casita equipada · 2 camas",
+      "rating": 4.98,
+      "resenas": 232,
+      "total": 77351,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "Casita completa, de las mejor calificadas.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 77351
+        }
+      ]
+    },
+    {
+      "id": "2587018",
+      "zona": "fortuna",
+      "nombre": "Studio con jacuzzi y vista al volcán",
+      "tipo": "Loft · 2 camas",
+      "rating": 4.8,
+      "resenas": 727,
+      "total": 87718,
+      "antes": 97464,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "Con descuento; jacuzzi mirando al volcán.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 87718
+        }
+      ]
+    },
+    {
+      "id": "44646379",
+      "zona": "samara",
+      "nombre": "Villas Jungle 5",
+      "tipo": "Casa entera · 1 cama",
+      "rating": 4.83,
+      "resenas": 12,
+      "total": 60468,
+      "cancelGratis": false,
+      "carro": true,
+      "disponible": true,
+      "nota": "La más barata; en Buenavista, fuera del pueblo: mejor con carro.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 60468
+        }
+      ]
+    },
+    {
+      "id": "1632917534938563955",
+      "zona": "samara",
+      "nombre": "Estudio a 3 min de la playa, Sámara centro",
+      "tipo": "Apartamento · 1 cama",
+      "rating": 4.91,
+      "resenas": 11,
+      "total": 70440,
+      "antes": 76347,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "En el centro, todo a pie.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 70440
+        }
+      ]
+    },
+    {
+      "id": "28607126",
+      "zona": "samara",
+      "nombre": "Surf Sámara Treehouse 2",
+      "tipo": "Cabaña en el bosque · cama queen",
+      "rating": 4.77,
+      "resenas": 321,
+      "total": 76642,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "Piscina, A/C, hamaca y bicis gratis; a 1,6 km del centro.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 76642
+        }
+      ]
+    },
+    {
+      "id": "50506460",
+      "zona": "samara",
+      "nombre": "Estudio a 3 min de la playa (el de 149 reseñas)",
+      "tipo": "Apartamento · 1 cama",
+      "rating": 4.84,
+      "resenas": 149,
+      "total": 89047,
+      "antes": 97907,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "Mismo anfitrión, más reseñas.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 89047
+        }
+      ]
+    },
+    {
+      "id": "31339027",
+      "zona": "samara",
+      "nombre": "Surf Sámara Casa del árbol 3",
+      "tipo": "Minicasa · 2 camas",
+      "rating": 4.81,
+      "resenas": 91,
+      "total": 95249,
+      "cancelGratis": false,
+      "carro": false,
+      "disponible": true,
+      "nota": "Casa del árbol, del mismo lugar que la Treehouse 2.",
+      "hist": [
+        {
+          "f": "2026-12-12",
+          "p": 95249
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "f": "2026-12-12",
+      "t": "Primera búsqueda: 6 opciones en La Fortuna (21–23 dic) y 5 en Sámara (28–30 dic) para 2 personas, con todas las tarifas de Airbnb incluidas. Combustible de diciembre y dólar a ₡445."
+    },
+    {
+      "f": "2026-12-13",
+      "t": "Dólar a ₡446 (BCCR venta ₡445,67; antes ₡445). Combustible y peaje Ruta 27 sin cambios. Airbnb no revisado hoy: no hubo navegador disponible, se mantienen los precios del 12 dic."
+    },
+    {
+      "f": "2026-12-13",
+      "t": "Meta nueva de ₡200.000 c/u: se eligen los Airbnb más baratos con buena calificación (Colibrí en La Fortuna; en Sámara, el estudio del centro sin carro y Villas Jungle 5 con carro)."
+    }
+  ]
+}
